@@ -1,4 +1,3 @@
-
 Creating stock orders via the API requires a few steps to be completed successfully.
 This article presents those steps along with API endpoints and payload that need to be used.
 A corresponding article describing the same process from retailers perspective can be found here: [How to order and receive stock](https://support.vendhq.com/hc/en-us/articles/201379570).
