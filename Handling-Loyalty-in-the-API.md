@@ -24,7 +24,7 @@ The first is finding out if loyalty on a given Vend account and if so, what is t
 The place where the majority of account-wide settings can be retrieved is the <strong><em>/api/config</em></strong> endpoint.
 The payload from this endpoint will (amongst many others) contain the following attributes.
 
-```
+```json
 {
   "config": {
     "retailer_id": "b1c50056-f019-11e3-a0f5-b8ca3a64f8f4",
@@ -44,7 +44,7 @@ The first one, <strong><em>enable\_loyalty</em></strong> shows if loyalty should
 The retailer also has the ability to modify the modify the <strong><em>loyalty\_value</em></strong> on a per-product basis.
 If that happens it will be reflected in the <strong><em>loyalty\_value</em></strong> attribute for every <strong><em>price\_book\_entry</em></strong> in the payload from <strong><em>/api/products</em></strong>:
 
-```
+```json
 {
   "products": [
     {
@@ -75,7 +75,7 @@ If his attribute has a non-zero value it should override the value calculated in
 
 It is also possible to control loyalty at customer level, so before adding <strong><em>loyalty\_value</em></strong> to a sale an application should check if the customer associated with this sale has loyalty enabled on their account.
 
-```
+```json
 {
     "customers": [
         {
@@ -101,7 +101,7 @@ It is also possible to control loyalty at customer level, so before adding <stro
 
 In order, for a sale to cause an increase in the <strong><em>loyalty\_balance</em></strong> for a customer, the <strong><em>loyalty\_value</em></strong> attribute has to be added to every line item (<strong><em>register\_sale\_product</em></strong>) of that sale like this:
 
-```
+```json
 {
   "id": "a604d16b-a999-bd9c-11e5-504fe9bb1492",
   "register_id": "b1e198a9-f019-11e3-a0f5-b8ca3a64f8f4",
@@ -133,7 +133,7 @@ The only way loyalty can be redeemed or the <strong><em>loyalty\_balance</em></s
 
 The first thing required to add a loyalty payment to a sale is the <strong><em>payment\_type\_id</em></strong>. It is the <strong><em>id</em></strong> of a <strong><em>payment\_type</em></strong> object which can be retrieved from the <strong><em>/api/payment\_types</em></strong> endpoint. A typical payload from that endpoint will contain data like this:
 
-```
+```json
 {
     "payment_types": [
         {
@@ -170,7 +170,7 @@ The next step in the redemption process should be chekcing how much loyalty cust
 The final step of redeeming loyalty is adding a payment of that type to a new or existing open sale.
 This can be achieved
 
-```
+```json
 {
     "register_id": "b1e198a9-f019-11e3-a0f5-b8ca3a64f8f4",
     "customer_id": "06e35f89-3783-11e6-ec7e-13193f7bd2ed",
