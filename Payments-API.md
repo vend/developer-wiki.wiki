@@ -64,7 +64,7 @@ Messages are JSON objects with at least the two required fields.
 - `PRINT`: Prints a receipt.  You can add content to the receipt with the
  receipt_html_extra field and if the receipt prints a merchant or customer
  copy with the copy_text field as described below.
-- `ACCEPT`: Trigger a successful transaction. If the payment type supports
+** `ACCEPT`: Trigger a successful transaction. If the payment type supports
  printing (and it is enabled) an approved transaction receipt will also print.
 - `DECLINE`: Cancel the transaction. If the payment type supports printing
  (and it is enabled) a declined transaction receipt will also print.
