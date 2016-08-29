@@ -45,11 +45,8 @@ this to your gateway:
 
 I can then use the `postMessage()` API, to handle that transaction,
 the flow may look something like this:
-1. SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I
-know which unique register this came from (the retailer could have multiple
-registers).
-2. SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a
-response of "ACCEPTED".
+1. SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I know which unique register this came from (the retailer could have multiple registers).
+2. SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a response of "ACCEPTED".
 3. SEND TO GATEWAY: "ACCEPT" step.
 
 Vend then completes the sale and prints a receipt with any "receipt_html_extra"
