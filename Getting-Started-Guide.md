@@ -1,0 +1,57 @@
+## Getting Started
+
+The aim of this guide is provide a practical example of how to get your payment
+integration ready for use with Vend.
+
+### How it works
+
+To use the payment API, your application will need to be set up as a payment
+type in the retailer's Vend account. When a user is finished adding products to
+a sale, they will click 'Pay' and then on the button for your integration to
+take payment.
+
+A modal/lightbox style window will appear containing an iFrame. In this
+iFrame we will load the URL you specify (this is referred to as the
+"gateway URL"). Once your page is loaded into the iframe, you will be able to
+communicate with the parent window (in this case the Vend Sell Screen) using the
+`postMessage()` API.
+
+### The In-app Experience
+
+Your payment integration will look just as if it were a built-in payment method,
+but when invoked will launch your service via an iFrame of your gateway URL.
+
+#### Example
+1. I create a payment gateway at https://mygateway.com which can communicate with
+payment terminals directly.
+
+2. In my Vend account I go to Setup -> Payment Types -> New Payment Type -> I choose
+"Credit Card" renamed to "My Gateway" -> then Save -> Edit "My Gateway"
+ -> enter "https://mygateway.com" in the gateway url field -> Save.
+
+The payment type is now configured to launch my custom payment gateway.
+
+3. On the Sell screen I choose to buy a coffee -> I press "Pay" -> then click
+the payment button named "My Gateway".
+
+4. The gateway for that payment type is now requested and two arguments are
+provided: the `origin` (Vend domain prefix, that looks like xxxx.vendhq.com)
+and the transaction `amount`.
+
+Therefore a sale processed on myvendstore.vendhq.com for $50 would look like
+this to your gateway:
+
+`GET https://mygateway.com?origin=myvendstore.vendhq.com&amount=50`
+
+I can then use the `postMessage()` API, to handle that transaction,
+the flow may look something like this:
+1. SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I
+know which unique register this came from (the retailer could have multiple
+registers).
+2. SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a
+response of "ACCEPTED".
+3. SEND TO GATEWAY: "ACCEPT" step.
+
+Vend then completes the sale and prints a receipt with any "receipt_html_extra"
+that I choose to include on the receipt. (this might be EMV data or the customer
+receipt info)

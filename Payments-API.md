@@ -1,20 +1,12 @@
 ## Overview
 
-Vend's Payments API allows an integration to use HTML5 postMessage to
+Vend's Payments API allows an integration to use the HTML5 `postMessage()` API to
 interact with the Sell Screen at the point of sale.
 
 Integrators can interact with the current sale and control its flow with options
  such as approve, decline and print.
 
-To use the payment API, your application will need to be set up as a payment
-type in the retailer's Vend account. When a user is finished adding products to
-a sale, they will click 'Pay' and then on the button for your integration.
-
-A modal lightbox style window will appear, containing an iFrame. In this
-iFrame, we will load a URL of your choice (this is referred to as the
-"gateway"). Once your page is loaded into the iframe, you will be able to
-communicate with the parent window (in this case, the Vend Sell Screen) using the
-postMessage API.
+For a hands-on guide see the [Getting Started Guide]().
 
 ## Messaging
 
@@ -24,7 +16,7 @@ Messages are expected to be sent and received as JSON-encoded strings.
 
 Sending messages are done by calling postMessage on the parent window.
 
-```
+```javascript
 var message = JSON.stringify({
     "success": true,
     "step": "DATA"
@@ -35,13 +27,13 @@ window.parent.postMessage(message, origin);
 Note that you will need to provide an origin parameter.
 An `origin` GET parameter is added to your gateway URL, so you should be able to use `window.location.search` to find this value.
 
-### Response
+#### Response
 
 The response payload when requesting the "DATA" step, as above, includes sales totals and the `register_id` so that the integrator can differentiate between multiple Vend registers. You can also use this ID to associate registers with payment terminals by serial number.
 
 Example response payload:
 
-```
+```javascript
 {
     "success": true,
     "step": "DATA",
@@ -58,7 +50,7 @@ Example response payload:
 }
 ```
 
-### Types
+#### Types
 
 Messages are JSON objects with at least the two required fields.
 
@@ -104,7 +96,7 @@ enable_close: boolean, optional
 Receiving messages is done by binding the `message` event on the child window
 (your iFrame's window):
 
-```
+```javascript
 window.addEventListener("message", function(event) {
    var data = JSON.parse(event.data);
 
@@ -125,6 +117,6 @@ gateway URL set as "/pay/example", which when used on the sell screen provides e
 This will provide you with a page to test each of the messages.  You can use
 the source of this as a good starting point.
 
-### See also
+#### See also
 - [Mozilla Developer Network - window.postMessage](https://developer.mozilla.org/en-US/docs/DOM/window.postMessage)
 - [David Walsh - HTML5's window.postMessage API](http://davidwalsh.name/window-postmessage)
