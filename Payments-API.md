@@ -59,7 +59,8 @@ Messages are JSON objects with at least the two required fields.
 | Key | Type | Required | Description |
 |:---:|:---: |:-------: |-----------------------|
 |`success`|boolean|required|Whether the step is considered successful.|
-|`step`|string|required|The step in the sales process that is being processed. 
+|`step`|string|required|The step in the sales process that is being processed.|
+Possible steps include:
 - `DATA`: Request additional information from Vend about the sale and
  payment.
 - `SETUP` Customise the payment dialogue.
@@ -71,7 +72,7 @@ Messages are JSON objects with at least the two required fields.
 - `DECLINE` Cancel the transaction. If the payment type supports printing
  (and it is enabled) a declined transaction receipt will also print.
 - `EXIT` Cleanly exit the process. Doesn't close the window but closes
- all other dialogues and unbinds postMessage handling.|
+ all other dialogues and unbinds postMessage handling.
 
 ### Optional
 
