@@ -1,1 +1,1 @@
-Written by everyday Venders.
+Written for developers by everyday Venders.
