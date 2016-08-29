@@ -54,11 +54,11 @@ Example response payload:
 
 Messages are JSON objects with at least the two required fields.
 
-#### Required
+### Required
 
-`step`
-string, required
-The step in the sales process that is being processed. 
+| Key | Type | Required | Description |
+|:---:|:---: |:-------: |-----------------------|
+|`step`|string|required|The step in the sales process that is being processed. 
 Possible steps include:
 - `DATA`: Request additional information from Vend about the sale and
  payment.
@@ -71,27 +71,18 @@ Possible steps include:
 - `DECLINE`: Cancel the transaction. If the payment type supports printing
  (and it is enabled) a declined transaction receipt will also print.
 - `EXIT`: Cleanly exit the process. Doesn't close the window but closes
- all other dialogues and unbinds postMessage handling.
+ all other dialogues and unbinds postMessage handling.|
+|`success`|boolean|required|Whether the step is considered successful.|
 
-`success`
-Boolean, required
-Whether the step is considered successful.
-
-#### Optional
+### Optional
 
 | Key | Type | Required | Description |
 |:---:|:---: |:-------: |-----------------------|
 |`receipt_html_extra`|string|optional|Any text (HTML) you would like added to the receipt.|
 |`print`|boolean|optional| Whether to print a receipt for this step.  Ignored if the step is already set to PRINT.|
-
-* `copy_text`: string, optional
- The merchant or customer copy label (defaults to "Customer Copy");
-
-* `setup`: object, optional
- Settings for the Payment dialogue.
-
-* `enable_close`: boolean, optional
-   Show or hide the close button and bar.
+|`copy_text`|string|optional|The merchant or customer copy label (defaults to "Customer Copy")|
+|`setup`|object|optional|Settings for the Payment dialogue.|
+|`enable_close`|boolean|optional|Show or hide the close button and bar.|
 
 ### Receiving
 
