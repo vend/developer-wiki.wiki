@@ -56,7 +56,7 @@ Messages are JSON objects with at least the two required fields.
 
 #### Required
 
-step: string, required
+* `step`: string, required
  The step in the sales process that is being processed. Possible steps include:
 - `DATA`: Request additional information from Vend about the sale and
  payment.
