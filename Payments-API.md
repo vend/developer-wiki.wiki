@@ -76,19 +76,19 @@ success: Boolean, required
 
 #### Optional
 
-receipt_html_extra: string, optional
+* `receipt_html_extra`: string, optional
  Any text (HTML) you would like added to the receipt.
 
-print: boolean, optional
+* `print`: boolean, optional
  Whether to print a receipt for this step.  Ignored if the step is already set to PRINT.
 
-copy_text: string, optional
+* `copy_text`: string, optional
  The merchant or customer copy label (defaults to "Customer Copy");
 
-setup: object, optional
+* `setup`: object, optional
  Settings for the Payment dialogue.
 
-enable_close: boolean, optional
+* `enable_close`: boolean, optional
    Show or hide the close button and bar.
 
 ### Receiving
