@@ -1,9 +1,9 @@
-## Getting Started
+# Overview
 
 The aim of this guide is provide a practical example of how to get your payment
 integration ready for use with Vend.
 
-### How it works
+## How it works
 
 To use the payment API, your application will need to be set up as a payment
 type in the retailer's Vend account. When a user is finished adding products to
@@ -16,12 +16,12 @@ iFrame we will load the URL you specify (this is referred to as the
 communicate with the parent window (in this case the Vend Sell Screen) using the
 `postMessage()` API.
 
-### The In-app Experience
+## The In-app Experience
 
 Your payment integration will look just as if it were a built-in payment method,
 but when invoked will launch your service via an iFrame of your gateway URL.
 
-#### Example
+### Example
 1. I create a payment gateway at https://mygateway.com which can communicate with
 payment terminals directly.
 
