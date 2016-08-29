@@ -79,11 +79,10 @@ Whether the step is considered successful.
 
 #### Optional
 
-* `receipt_html_extra`: string, optional
- Any text (HTML) you would like added to the receipt.
-
-* `print`: boolean, optional
- Whether to print a receipt for this step.  Ignored if the step is already set to PRINT.
+| Key | Type | Required | Description |
+|:---:|:---: |:-------: |-----------------------|
+|`receipt_html_extra`|string|optional|Any text (HTML) you would like added to the receipt.|
+|`print`|boolean|optional| Whether to print a receipt for this step.  Ignored if the step is already set to PRINT.|
 
 * `copy_text`: string, optional
  The merchant or customer copy label (defaults to "Customer Copy");
