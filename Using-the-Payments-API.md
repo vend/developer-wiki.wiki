@@ -27,9 +27,7 @@ payment terminals directly.
 
 2. In my Vend account I go to Setup -> Payment Types -> New Payment Type -> I choose
 "Credit Card" renamed to "My Gateway" -> then Save -> Edit "My Gateway"
- -> enter "https://mygateway.com" in the gateway url field -> Save.
-
-The payment type is now configured to launch my custom payment gateway.
+ -> enter "https://mygateway.com" in the gateway url field -> Save. The payment type is now configured to launch my custom payment gateway.
 
 3. On the Sell screen I choose to buy a coffee -> I press "Pay" -> then click
 the payment button named "My Gateway".
@@ -45,9 +43,10 @@ this to your gateway:
 
 I can then use the `postMessage()` API, to handle that transaction,
 the flow may look something like this:
-1. SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I know which unique register this came from (the retailer could have multiple registers).
-2. SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a response of "ACCEPTED".
-3. SEND TO GATEWAY: "ACCEPT" step.
+
+* SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I know which unique register this came from (the retailer could have multiple registers).
+* SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a response of "ACCEPTED".
+* SEND TO GATEWAY: "ACCEPT" step.
 
 Vend then completes the sale and prints a receipt with any "receipt_html_extra"
 that I choose to include on the receipt. (this might be EMV data or the customer
