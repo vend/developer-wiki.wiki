@@ -1,2 +1,2 @@
 - [Home](https://github.com/vend/vend-api-docs/wiki)
-- [Payments API]()
+- [Payments API](https://github.com/vend/vend-api-docs/wiki/Payments-API)
