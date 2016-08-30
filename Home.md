@@ -3,5 +3,5 @@
 Welcome to Vend's Developer Wiki. 
 
 ### Contents 
-- [Payments API](https://github.com/vend/vend-api-docs/wiki/Payments-API)
-- [Using the Payments API](https://github.com/vend/vend-api-docs/wiki/Using-the-Payments-API)
+- [Payments API Reference](https://github.com/vend/vend-api-docs/wiki/Payments-API)
+- [Payments API Usage](https://github.com/vend/vend-api-docs/wiki/Using-the-Payments-API)
