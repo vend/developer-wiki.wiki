@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 Vend's Payments API allows an integration to use the HTML5 `postMessage()` API to
 interact with the Sell Screen at the point of sale.
