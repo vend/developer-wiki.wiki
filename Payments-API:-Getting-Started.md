@@ -16,7 +16,7 @@ iFrame we will load the URL you specify (this is referred to as the
 communicate with the parent window (in this case the Vend Sell Screen) using the
 `postMessage()` API.
 
-## The In-app Experience
+### The In-app Experience
 
 Your payment integration will look just as if it were a built-in payment method,
 but when invoked will launch your service via an iFrame of your gateway URL.
