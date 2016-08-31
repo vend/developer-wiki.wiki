@@ -48,8 +48,9 @@ this to your gateway:
 
 `GET https://mygateway.com?origin=myvendstore.vendhq.com&amount=50.00`
 
-I can then use the `Window.postMessage()` API, to handle that transaction.
-The flow may look something like this:
+You can then use the `Window.postMessage()` API, to handle that transaction.
+
+### Example Flow
 
 * SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I know which unique register this came from (the retailer could have multiple registers).
 * SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a response of "ACCEPTED".
