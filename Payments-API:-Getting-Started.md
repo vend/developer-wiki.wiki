@@ -5,9 +5,9 @@ integration ready for use with Vend.
 
 * [Prerequisites](#prerequisites)
 * [In-app Experience](#in-app-experience)
-* [In-app Example](#in-app-example)
+* [Example](#example)
 * [How it Works](#how-it-works)
-* [Flow Example](#flow-example)
+* [Flow](#flow)
 
 ## Prerequisites
 
