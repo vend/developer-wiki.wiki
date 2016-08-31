@@ -29,13 +29,9 @@ payment terminals directly.
 "Credit Card" renamed to "My Gateway" -> then Save -> Edit "My Gateway"
  -> enter "https://mygateway.com" in the gateway url field -> Save. The payment type is now configured to launch my custom payment gateway.
 
-3. On the Sell screen I choose to buy an item -> I press "Pay" 
+3. On the Sell screen I choose to buy an item -> I press "Pay". ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/sell-screen-v1.png)
 
-![](https://github.com/vend/vend-api-docs/blob/master/images/payments/sell-screen-v1.png)
-
-4. I now click the payment button named "My Gateway".
-
-![](https://github.com/vend/vend-api-docs/blob/master/images/payments/pay-screen-v1.png)
+4. I now click the payment button named "My Gateway". ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/pay-screen-v1.png)
 
 5. The gateway for that payment type is now requested and two arguments are
 provided: the `origin` (Vend domain prefix, that looks like xxxx.vendhq.com)
