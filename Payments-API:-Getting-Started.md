@@ -31,7 +31,7 @@ payment terminals directly.
 
 4. From the dropdown choose **Credit Card** and rename it to **My Gateway** -> Then **Save**. ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/new-credit-card-payment-type-v1.png)
 
-5. Now **Edit "My Gateway"** -> enter **https://mygateway.com** (this is your actual gateway URL) in the **Gateway (optional)** field -> **Save**. The payment type is now configured to launch my custom payment gateway. !()[https://github.com/vend/vend-api-docs/blob/master/images/payments/add-payment-type-gateway-v1.png]
+5. Now **Edit "My Gateway"** -> enter **https://mygateway.com** (this is your actual gateway URL) in the **Gateway (optional)** field -> **Save**. The payment type is now configured to launch my custom payment gateway. ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/add-payment-type-gateway-v1.png)
 
 5. On the Sell screen choose to buy an item -> And press **Pay**. ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/sell-screen-v1.png)
 
