@@ -4,10 +4,10 @@ The aim of this guide is provide a practical example of how to get your payment
 integration ready for use with Vend.
 
 * [Prerequisites](#prerequisites)
-* In-app Experience
-* In-app Example
-* How it Works
-* Flow Example
+* [In-app Experience](#in-app-experience)
+* [In-app Example](#in-app-example)
+* [How it Works](#how-it-works)
+* [Flow Example](#flow-example)
 
 ## Prerequisites
 
