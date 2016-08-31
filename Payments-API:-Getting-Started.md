@@ -3,7 +3,7 @@
 The aim of this guide is provide a practical example of how to get your payment
 integration ready for use with Vend.
 
-## How it works
+## Prerequisites
 
 To use the payment API, your application will need to be set up as a payment
 type in the retailer's Vend account. When a user is finished adding products to
@@ -37,22 +37,25 @@ payment terminals directly.
 
 6. Now click the payment button named **My Gateway**. ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/pay-screen-v1.png)
 
-7. The gateway for that payment type is now requested and two arguments are
-provided: the `origin` (Vend domain prefix, that looks like xxxx.vendhq.com)
-and the transaction `amount`.
+7. The gateway for that payment type is now requested and your gateway will show embedded in a modal. ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/payment-modal-v1.png)
+
+## How it Works
+
+Two arguments are provided as query parameters to your gateway URL. These are the `origin` (Vend domain prefix, that looks like xxxx.vendhq.com) and the transaction `amount`.
 
 Therefore a sale processed on myvendstore.vendhq.com for $50 would look like
 this to your gateway:
 
-`GET https://mygateway.com?origin=myvendstore.vendhq.com&amount=50`
+`GET https://mygateway.com?origin=myvendstore.vendhq.com&amount=50.00`
 
-I can then use the `postMessage()` API, to handle that transaction,
-the flow may look something like this:
+I can then use the `Window.postMessage()` API, to handle that transaction.
+The flow may look something like this:
 
 * SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I know which unique register this came from (the retailer could have multiple registers).
 * SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a response of "ACCEPTED".
 * SEND TO GATEWAY: "ACCEPT" step.
 
-Vend then completes the sale and prints a receipt with any "receipt_html_extra"
-that I choose to include on the receipt. (this might be EMV data or the customer
-receipt info)
+Vend then completes the sale and prints a receipt with any `receipt_html_extra` you provide embedded in the receipt (this might be EMV data or the customer
+receipt info).
+
+## Further info.
