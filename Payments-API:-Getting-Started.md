@@ -22,18 +22,20 @@ Your payment integration will look just as if it were a built-in payment method,
 but when invoked will launch your service via an iFrame of your gateway URL.
 
 ### Example
-1. I create a payment gateway at https://mygateway.com which can communicate with
+1. I create a public-facing payment gateway at https://mygateway.com which can communicate with
 payment terminals directly.
 
-2. In my Vend account I go to Setup -> Payment Types -> New Payment Type -> I choose
-"Credit Card" renamed to "My Gateway" -> then Save -> Edit "My Gateway"
- -> enter "https://mygateway.com" in the gateway url field -> Save. The payment type is now configured to launch my custom payment gateway.
+2. In my Vend account I go to Setup -> Payment Types. ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/setup-payment-types-v1.png)
 
-3. On the Sell screen I choose to buy an item -> I press "Pay". ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/sell-screen-v1.png)
+3. Choose New Payment Type -> Then "Credit Card" renamed to "My Gateway" -> And Save. ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/new-credit-card-payment-type-v1.png)
 
-4. I now click the payment button named "My Gateway". ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/pay-screen-v1.png)
+4. Now Edit "My Gateway" -> enter "https://mygateway.com" in the gateway url field -> Save. The payment type is now configured to launch my custom payment gateway. !()[https://github.com/vend/vend-api-docs/blob/master/images/payments/add-payment-type-gateway-v1.png]
 
-5. The gateway for that payment type is now requested and two arguments are
+5. On the Sell screen I choose to buy an item -> I press "Pay". ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/sell-screen-v1.png)
+
+6. I now click the payment button named "My Gateway". ![](https://github.com/vend/vend-api-docs/blob/master/images/payments/pay-screen-v1.png)
+
+7. The gateway for that payment type is now requested and two arguments are
 provided: the `origin` (Vend domain prefix, that looks like xxxx.vendhq.com)
 and the transaction `amount`.
 
