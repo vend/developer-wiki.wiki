@@ -10,9 +10,8 @@ For a hands-on guide see [Using the Payments API](https://github.com/vend/vend-a
 
 ### Contents
 
-* [Messaging](#messaging)
-* [Sending](#sending)
-* [Receiving](#receiving)
+* [Messages: Sending](#sending)
+* [Messages: Receiving](#receiving)
 * [Examples](#examples)
 * [See Also](#see-also)
 
