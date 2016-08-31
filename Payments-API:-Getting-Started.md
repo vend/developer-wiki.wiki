@@ -27,7 +27,7 @@ communicate with the parent window (in this case the Vend Sell Screen) using the
 Your payment integration will look just as if it were a built-in payment method,
 but when invoked will launch your service via an iFrame of your gateway URL.
 
-### In-App Example
+### Example
 1. I create a public-facing payment gateway at https://mygateway.com which can communicate with
 payment terminals directly.
 
@@ -56,7 +56,7 @@ this to your gateway:
 
 You can then use the `Window.postMessage()` API, to handle that transaction.
 
-### Flow Example
+### Flow
 
 * SEND TO GATEWAY: "DATA" step to get more sale info like `register_id` so I know which unique register this came from (the retailer could have multiple registers).
 * SEND TO TERMINAL: Payment amount, terminal checks with process, and I get a response of "ACCEPTED".
