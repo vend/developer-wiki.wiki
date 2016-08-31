@@ -8,6 +8,12 @@ Integrators can interact with the current sale and control its flow with options
 
 For a hands-on guide see [Using the Payments API](https://github.com/vend/vend-api-docs/wiki/Using-the-Payments-API).
 
+* [Messaging](#messaging)
+* [Sending](#sending)
+* [Receiving](#receiving)
+* [Examples](#examples)
+* [See Also](#see-also)
+
 ## Messaging
 
 Messages are expected to be sent and received as JSON-encoded strings.
@@ -110,6 +116,6 @@ gateway URL set as "/pay/example", which when used on the sell screen provides e
 This will provide you with a page to test each of the messages.  You can use
 the source of this as a good starting point.
 
-#### See also
+### See also
 - [Mozilla Developer Network - window.postMessage](https://developer.mozilla.org/en-US/docs/DOM/window.postMessage)
 - [David Walsh - HTML5's window.postMessage API](http://davidwalsh.name/window-postmessage)
