@@ -3,7 +3,7 @@
 The aim of this guide is provide a practical example of how to get your payment
 integration ready for use with Vend.
 
-#### Contents
+### Contents
 
 * [Prerequisites](#prerequisites)
 * [In-app Experience](#in-app-experience)
