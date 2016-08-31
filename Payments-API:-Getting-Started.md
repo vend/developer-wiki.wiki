@@ -3,6 +3,12 @@
 The aim of this guide is provide a practical example of how to get your payment
 integration ready for use with Vend.
 
+* [Prerequisites](#prerequisites)
+* In-app Experience
+* In-app Example
+* How it Works
+* Flow Example
+
 ## Prerequisites
 
 To use the payment API, your application will need to be set up as a payment
