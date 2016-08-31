@@ -57,5 +57,3 @@ The flow may look something like this:
 
 Vend then completes the sale and prints a receipt with any `receipt_html_extra` you provide embedded in the receipt (this might be EMV data or the customer
 receipt info).
-
-## Further info.
