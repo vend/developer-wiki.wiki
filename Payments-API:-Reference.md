@@ -8,7 +8,7 @@ Integrators can interact with the current sale and control its flow with options
 
 For a hands-on guide see [Using the Payments API](https://github.com/vend/vend-api-docs/wiki/Using-the-Payments-API).
 
-#### Contents
+### Contents
 
 * [Messaging](#messaging)
 * [Sending](#sending)
