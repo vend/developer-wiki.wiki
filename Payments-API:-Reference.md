@@ -54,7 +54,7 @@ Example response payload:
 
 Messages are JSON objects with at least the two required fields.
 
-### Required
+#### Required
 
 | Key | Type | Required | Description |
 |:---:|:---: |:-------: |-----------------------|
@@ -74,7 +74,7 @@ Possible steps include:
 - `EXIT` Cleanly exit the process. Doesn't close the window but closes
  all other dialogues and unbinds postMessage handling.
 
-### Optional
+#### Optional
 
 | Key | Type | Required | Description |
 |:---:|:---: |:-------: |-----------------------|
