@@ -1,3 +1,3 @@
 - [Home](https://github.com/vend/vend-api-docs/wiki)
-- [Payments API: Reference](https://github.com/vend/vend-api-docs/wiki/Payments-API)
-- [Payments API: Getting Started](https://github.com/vend/vend-api-docs/wiki/Using-the-Payments-API)
+- [Payments API: Reference](https://github.com/vend/vend-api-docs/wiki/Payments-API:-Reference)
+- [Payments API: Getting Started](https://github.com/vend/vend-api-docs/wiki/Payments-API:-Getting-Started)
