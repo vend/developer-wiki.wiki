@@ -385,3 +385,10 @@ Unfortunately, that payload doesn't include all the information that the API usu
     ]
 }
 ```
+
+
+***
+NOTE: An important thing to remember, related to composite products is that a simple product used as a composite child, cannot be deleted. Before that product can be deleted, all the composite products using it as a component have to be deleted first.
+
+***
+
