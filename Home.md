@@ -3,13 +3,15 @@
 Welcome to Vend's Developer Wiki. 
 
 ##REST API  
-- [Loyalty](https://github.com/vend/vend-api-docs/wiki/Loyalty-how_to)
-- [Consignments](https://github.com/vend/vend-api-docs/wiki/Consignments-how_to)
+- [Loyalty](https://github.com/vend/developer-wiki/wiki/Loyalty-how_to)
+- [Consignments](https://github.com/vend/developer-wiki/wiki/Consignments-how_to)
+- [Community client libraries](https://github.com/vend/developer-wiki/wiki/Community-client-libraries)
+- [Interesting projects and other resources](https://github.com/vend/developer-wiki/wiki/Useful-resources-and-interesting-projects)
 
 ##Payments  
- - [Payments API: Reference](https://github.com/vend/vend-api-docs/wiki/Payments-API:-Reference)
- - [Payments API: Getting Started](https://github.com/vend/vend-api-docs/wiki/Payments-API:-Getting-Started)
+ - [Payments API: Reference](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference)
+ - [Payments API: Getting Started](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started)
 
 ##Ecommerce  
- - [Theme Filters](https://github.com/vend/vend-api-docs/wiki/Theme-Filters)
- - [Theme Objects](https://github.com/vend/vend-api-docs/wiki/Theme-Objects) 
+ - [Theme Filters](https://github.com/vend/developer-wiki/wiki/Theme-Filters)
+ - [Theme Objects](https://github.com/vend/developer-wiki/wiki/Theme-Objects) 
