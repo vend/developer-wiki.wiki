@@ -108,4 +108,14 @@ The important thing to remember here is that the API doesn't verify in any way i
 
 # How to create variants
 
-# Variant updates and `base_name`
+**WIP**
+
+
+# Gotchas
+
+## Variant updates and `base_name`
+
+When updating a product which is a part of a variant product, there's one important thing to watch out for. The name of the product delivered in the payload will be concatenated from the "root" defined as name by the user and all the variant option values, separated by the `/` character, e.g. `"iPad case / black"`. If a name like that gets posted back to the API it will be stored as the name attribute and the next time it is retrieved from the API all the variant options will be duplicated like `"iPad case / black / black"`.
+There are 2 way to avoid that behaviour:
+ 1. Avoid posting the name back to the API altogether
+ 2. Read the root of the name from the `base_name` attribute and post that as `name`
