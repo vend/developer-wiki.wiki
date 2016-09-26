@@ -1,4 +1,15 @@
-# _WIP_
+Table of Contents
+=================
+
+  * [Product structure and how to recognise variants](#product-structure-and-how-to-recognise-variants)
+    * [Parent - child relationship](#parent---child-relationship)
+      * [handle](#handle)
+      * [variant_parent_id and <code>has_variants</code>](#variant_parent_id-and-has_variants)
+    * [Variant options - variant's unique characteristics](#variant-options---variants-unique-characteristics)
+  * [Variant property inheritance](#variant-property-inheritance)
+  * [How to get all the variants](#how-to-get-all-the-variants)
+  * [How to create variants](#how-to-create-variants)
+  * [Variant updates and base_name](#variant-updates-and-base_name)
 
 # Product structure and how to recognise variants
 
