@@ -1,6 +1,7 @@
 Table of Contents
 =================
 
+  * [Table of Contents](#table-of-contents)
   * [Product structure and how to recognise variants](#product-structure-and-how-to-recognise-variants)
     * [Parent - child relationship](#parent---child-relationship)
       * [handle](#handle)
@@ -9,7 +10,8 @@ Table of Contents
   * [Variant property inheritance](#variant-property-inheritance)
   * [How to get all the variants](#how-to-get-all-the-variants)
   * [How to create variants](#how-to-create-variants)
-  * [Variant updates and base_name](#variant-updates-and-base_name)
+  * [Gotchas](#gotchas)
+    * [Variant updates and base_name](#variant-updates-and-base_name)
 
 # Product structure and how to recognise variants
 
