@@ -58,7 +58,8 @@ There are 3 possible combinations in which those attributes can exist:
 
 ## Variant options - variant's unique characteristics
 
-Apart from the "structural" attributes discussed above there are also some which define unique properties of each variant (parent or child)
+Apart from the "structural" attributes discussed above there are also some which define unique properties of each variant (parent or child) - so-called variant options. In total, Vend allows the user to define 3 different options. The are usually used to describe properties like colour, size, fabric, etc.
+A simple example of a product with the `Color` option defined as `black` will look like this in the payload:
 
 ```json
   {
@@ -77,8 +78,7 @@ Apart from the "structural" attributes discussed above there are also some which
 
 # Variant property inheritance
 
-When interrogating a product's properties it's important to know that for variant children 
-
+When interrogating a product's properties, it's important to know that variant children don't hold all the data related to them. Some of that data is only available on the parent.  
 The following attributes of a product are always inherited from the parent:
  - Name
  - Handle
@@ -112,12 +112,11 @@ The important thing to remember here is that the API doesn't verify in any way i
 
 **WIP**
 
-
 # Gotchas
 
 ## Variant updates and `base_name`
 
 When updating a product which is a part of a variant product, there's one important thing to watch out for. The name of the product delivered in the payload will be concatenated from the "root" defined as name by the user and all the variant option values, separated by the `/` character, e.g. `"iPad case / black"`. If a name like that gets posted back to the API it will be stored as the name attribute and the next time it is retrieved from the API all the variant options will be duplicated like `"iPad case / black / black"`.
-There are 2 way to avoid that behaviour:
- 1. Avoid posting the name back to the API altogether
- 2. Read the root of the name from the `base_name` attribute and post that as `name`
+There are 2 ways to avoid that behaviour:
+ 1. Avoid posting the name back to the API if you don't really want to change it,
+ 2. Read the root of the name from the `base_name` attribute and post that as `name`.
