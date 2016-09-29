@@ -228,7 +228,13 @@ _Response payload:_
   }
   ```
 
-# 6. Final notes
+# 6. Results
+
+That's that the final result will look like in the web application:
+
+![variants](https://github.com/vend/developer-wiki/blob/master/images/variants.png)
+
+# 7. Final notes
 
 - In order to delete the main product, all variants need to be deleted first.
 - Variants can't be re-assigned from one parent to another
