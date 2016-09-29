@@ -110,7 +110,7 @@ The important thing to remember here is that the API doesn't verify in any way i
 
 # How to create variants
 
-**WIP**
+Due to its size, this section was extracted into a separate article here: [Creating variant products via the API](https://github.com/vend/developer-wiki/wiki/Creating-variant-products-via-the-API)
 
 # Gotchas
 
