@@ -1,6 +1,6 @@
 The following steps can be used to create a set of variant products
 
-# 1. Create main/parent product
+1. # Create main/parent product
 
 All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs to be posted along with at least one set of variant options. It can be done by sending a POST request with the following payload to:
 
@@ -8,7 +8,7 @@ All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs t
   http://{domain_prefix}.vendhq.com/api/products
   ```
 
-_Request payload:_
+  _Request payload:_
 
   ```json
   {
@@ -21,7 +21,7 @@ _Request payload:_
   }
   ```
 
-_Response payload:_
+  _Response payload:_
 
   ```json
   {
@@ -47,9 +47,9 @@ _Response payload:_
   }
   ```
 
-> **NOTE:** You can see above that the `variant_option_one_name` value appears as black, even though it was submitted in the payload. That is because variant options are only active for variant products and our product doesn't really have any variant children yet. Don't worry, we'll create them in a second.
+> **NOTE:** You can see above that the `variant_option_one_name` value appears as blank, even though it was submitted in the payload. That is because variant options are only active for variant products and our product doesn't really have any variant children yet. Don't worry, we'll create them in a second.
 
-2. Create the first variant
+# 2. Create the first variant
 
 In order to do that, we'll need to post a very similar payload as for the main product. There are 2 things that we **have** to change, the `sku` and the variant option value. The important thing to make sure of here is that the `handle` has to be exactly the same as the one of the parent product.
 
@@ -92,7 +92,7 @@ _Response payload:_
   }
   ```
 
-3. Create another variant
+3. # Create another variant
 
 Let's just create another variant to have some more data to present.
 
