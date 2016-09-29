@@ -1,8 +1,3 @@
-***
-*__NOTE: this is not an officially supported feature of the API. The reason why this functionality is not a part of the official API is that it behaves slightly differently to the rest of the API.
-The next version of the API will fix those behaviours, and an equivalent functionality will be officially supported.__*
-***
-
 To create a composite product via the API, you will need some existing products to use as the composite components. For the purpose of this example, we will create a couple of new products, but those can be some other products already existing in the account. It's just important to remember that those can't be variant products or other composite products.
 
 ## Creating new simple products
