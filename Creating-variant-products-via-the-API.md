@@ -1,6 +1,6 @@
 The following steps can be used to create a set of variant products
 
-1. # Create main/parent product
+# 1. Create main/parent product
 
 All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs to be posted along with at least one set of variant options. It can be done by sending a POST request with the following payload to:
 
@@ -8,7 +8,7 @@ All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs t
   http://{domain_prefix}.vendhq.com/api/products
   ```
 
-  _Request payload:_
+_Request payload:_
 
   ```json
   {
@@ -21,7 +21,7 @@ All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs t
   }
   ```
 
-  _Response payload:_
+_Response payload:_
 
   ```json
   {
@@ -42,7 +42,7 @@ All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs t
           "active": true,
           "name": "API Variant / yellow",
           "base_name": "API Variant",
-      ...
+          ...
       }
   }
   ```
@@ -87,12 +87,12 @@ _Response payload:_
           "active": true,
           "name": "API Variant / orange",
           "base_name": "API Variant",
-      ...
+          ...
       }
   }
   ```
 
-3. # Create another variant
+# 3. Create another variant
 
 Let's just create another variant to have some more data to present.
 
@@ -130,7 +130,7 @@ _Response payload:_
           "active": true,
           "name": "API Variant / red",
           "base_name": "API Variant",
-      ...
+          ...
       }
   }
   ```
@@ -143,79 +143,85 @@ We can do that by making a GET request to:
   http://{domain_prefix}.vendhq.com/api/products
   ```
 
-```json
-{
-    "products": [
-        {
-            "id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-            "source_id": "",
-            "variant_source_id": "",
-            "handle": "api_variant_handle",
-            "type": "",
-            "has_variants": true,
-            "variant_parent_id": "",
-            "variant_option_one_name": "sample_color",
-            "variant_option_one_value": "yellow",
-            "variant_option_two_name": "",
-            "variant_option_two_value": "",
-            "variant_option_three_name": "",
-            "variant_option_three_value": "",
-            "active": true,
-            "name": "API Variant / yellow",
-            "base_name": "API Variant",
-        ...
-}
-```
+  _Response payload:_
+
+  ```json
+  {
+      "products": [
+          {
+              "id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
+              "source_id": "",
+              "variant_source_id": "",
+              "handle": "api_variant_handle",
+              "type": "",
+              "has_variants": true,
+              "variant_parent_id": "",
+              "variant_option_one_name": "sample_color",
+              "variant_option_one_value": "yellow",
+              "variant_option_two_name": "",
+              "variant_option_two_value": "",
+              "variant_option_three_name": "",
+              "variant_option_three_value": "",
+              "active": true,
+              "name": "API Variant / yellow",
+              "base_name": "API Variant",
+              ...
+          }
+      ]
+  }
+  ```
 
 Because this product finally has valid variants, the `variant_option_one_name` is returned with its value.
 
 5. Get all the variants
 
-We can also use the `handle` query parameter to retrieve all the products with a given handle, which effectively means all the variants (parent and children):
+Using the `handle` query parameter we can retrieve all the products with a given handle, which effectively means all the variants (parent and children) of that product:
 
 ```
-https://{domain_prefix}.vendhq.com/api/products?handle=api_variant_handle
+https://{domain_prefix}.vendhq.com/api/products?handle={api_variant_handle}
 ```
 
-```
-{
-    "products": [
-        {
-            "id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-            "source_id": "",
-            "variant_source_id": "",
-            "handle": "api_variant_handle",
-            "type": "",
-            "has_variants": true,
-            "variant_parent_id": "",
-            "variant_option_one_name": "sample_color",
-            "variant_option_one_value": "yellow",
-        ...
-        },
-        {
+_Response payload:_
+
+  ```json
+  {
+      "products": [
+          {
+              "id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
+              "source_id": "",
+              "variant_source_id": "",
+              "handle": "api_variant_handle",
+              "type": "",
+              "has_variants": true,
+              "variant_parent_id": "",
+              "variant_option_one_name": "sample_color",
+              "variant_option_one_value": "yellow",
+          ...
+          },
+          {
             "id": "06bf537b-c783-11e6-f6b9-85d842b2f7a5",
-            "source_id": "",
-            "variant_source_id": "",
-            "handle": "api_variant_handle",
-            "type": "",
-            "has_variants": false,
-            "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-            "variant_option_one_name": "sample_color",
-            "variant_option_one_value": "orange"
-        ...
-        },
-        {
-            "id": "06bf537b-c783-11e6-f6b9-85d80bdc36c0",
-            "source_id": "",
-            "variant_source_id": "",
-            "handle": "api_variant_handle",
-            "type": "",
-            "has_variants": false,
-            "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-            "variant_option_one_name": "sample_color",
-            "variant_option_one_value": "red"
-        ...
-        }
-    ]
-}
-```
+              "source_id": "",
+              "variant_source_id": "",
+              "handle": "api_variant_handle",
+              "type": "",
+              "has_variants": false,
+              "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
+              "variant_option_one_name": "sample_color",
+              "variant_option_one_value": "orange"
+          ...
+          },
+          {
+              "id": "06bf537b-c783-11e6-f6b9-85d80bdc36c0",
+              "source_id": "",
+              "variant_source_id": "",
+              "handle": "api_variant_handle",
+              "type": "",
+              "has_variants": false,
+              "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
+              "variant_option_one_name": "sample_color",
+              "variant_option_one_value": "red"
+          ...
+          }
+      ]
+  }
+  ```
