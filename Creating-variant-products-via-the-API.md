@@ -2,52 +2,52 @@ The following steps can be used to create a set of variant products
 
 # 1. Create main/parent product
 
-All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs to be posted along with at least one set of variant options. It can be done by sending a POST request with the following payload to
+All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs to be posted along with at least one set of variant options. It can be done by sending a POST request with the following payload to:
 
-```
-http://{domain_prefix}.vendhq.com/api/products
-```
+  ```
+  http://{domain_prefix}.vendhq.com/api/products
+  ```
 
 _Request payload:_
 
-```json
-{
-	"name": "API Variant",
-	"sku": "api_variant_sku",
-	"handle": "api_variant_handle",
-	"retail_price": 123.45678,
-	"variant_option_one_name": "sample_color",
-	"variant_option_one_value": "yellow"
-}
-```
+  ```json
+  {
+      "name": "API Variant",
+      "sku": "api_variant_sku",
+      "handle": "api_variant_handle",
+      "retail_price": 123.45678,
+      "variant_option_one_name": "sample_color",
+      "variant_option_one_value": "yellow"
+  }
+  ```
 
 _Response payload:_
 
-```json
-{
-	"product": {
-		"id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-		"source_id": "",
-		"variant_source_id": "",
-		"handle": "api_variant_handle",
-		"type": "",
-		"has_variants": true,
-		"variant_parent_id": "",
-		"variant_option_one_name": "",
-		"variant_option_one_value": "yellow",
-		"variant_option_two_name": "",
-		"variant_option_two_value": "",
-		"variant_option_three_name": "",
-		"variant_option_three_value": "",
-		"active": true,
-		"name": "API Variant / yellow",
-		"base_name": "API Variant",
-        ...
-	}
-}
-```
-> **NOTE:** You can see above that the `variant_option_one_name` value appears as black, even though it was submitted in the payload. That is because variant options are only active for variant products and our product doesn't really have any variant children yet. Don't worry, we'll create them in a second.
+  ```json
+  {
+      "product": {
+          "id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
+          "source_id": "",
+          "variant_source_id": "",
+          "handle": "api_variant_handle",
+          "type": "",
+          "has_variants": true,
+          "variant_parent_id": "",
+          "variant_option_one_name": "",
+          "variant_option_one_value": "yellow",
+          "variant_option_two_name": "",
+          "variant_option_two_value": "",
+          "variant_option_three_name": "",
+          "variant_option_three_value": "",
+          "active": true,
+          "name": "API Variant / yellow",
+          "base_name": "API Variant",
+      ...
+      }
+  }
+  ```
 
+> **NOTE:** You can see above that the `variant_option_one_name` value appears as black, even though it was submitted in the payload. That is because variant options are only active for variant products and our product doesn't really have any variant children yet. Don't worry, we'll create them in a second.
 
 2. Create the first variant
 
@@ -55,42 +55,42 @@ In order to do that, we'll need to post a very similar payload as for the main p
 
 _Request payload:_
 
-```json
-{
-	"name": "API Variant",
-	"sku": "api_variant_sku_1",
-	"handle": "api_variant_handle",
-	"retail_price": 123.45678,
-	"variant_option_one_name": "sample_color",
-	"variant_option_one_value": "orange"
-}
-```
+  ```json
+  {
+      "name": "API Variant",
+      "sku": "api_variant_sku_1",
+      "handle": "api_variant_handle",
+      "retail_price": 123.45678,
+      "variant_option_one_name": "sample_color",
+      "variant_option_one_value": "orange"
+  }
+  ```
 
 _Response payload:_
 
-```json
-{
-    "product": {
-        "id": "06bf537b-c783-11e6-f6b9-85d842b2f7a5",
-        "source_id": "",
-        "variant_source_id": "",
-        "handle": "api_variant_handle",
-        "type": "",
-        "has_variants": false,
-        "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-        "variant_option_one_name": "",
-        "variant_option_one_value": "orange",
-        "variant_option_two_name": "",
-        "variant_option_two_value": "",
-        "variant_option_three_name": "",
-        "variant_option_three_value": "",
-        "active": true,
-        "name": "API Variant / orange",
-        "base_name": "API Variant",
-        ...
-    }
-}
-```
+  ```json
+  {
+      "product": {
+          "id": "06bf537b-c783-11e6-f6b9-85d842b2f7a5",
+          "source_id": "",
+          "variant_source_id": "",
+          "handle": "api_variant_handle",
+          "type": "",
+          "has_variants": false,
+          "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
+          "variant_option_one_name": "",
+          "variant_option_one_value": "orange",
+          "variant_option_two_name": "",
+          "variant_option_two_value": "",
+          "variant_option_three_name": "",
+          "variant_option_three_value": "",
+          "active": true,
+          "name": "API Variant / orange",
+          "base_name": "API Variant",
+      ...
+      }
+  }
+  ```
 
 3. Create another variant
 
@@ -98,50 +98,50 @@ Let's just create another variant to have some more data to present.
 
 _Request payload:_
 
-```json
-{
-	"name": "API Variant",
-	"sku": "api_variant_sku_2",
-	"handle": "api_variant_handle",
-	"retail_price": 123.45678,
-	"variant_option_one_name": "sample_color",
-	"variant_option_one_value": "red"
-}
-```
+  ```json
+  {
+        "name": "API Variant",
+        "sku": "api_variant_sku_2",
+        "handle": "api_variant_handle",
+        "retail_price": 123.45678,
+        "variant_option_one_name": "sample_color",
+        "variant_option_one_value": "red"
+  }
+  ```
 
 _Response payload:_
 
-```json
-{
-    "product": {
-        "id": "06bf537b-c783-11e6-f6b9-85d80bdc36c0",
-        "source_id": "",
-        "variant_source_id": "",
-        "handle": "api_variant_handle",
-        "type": "",
-        "has_variants": false,
-        "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-        "variant_option_one_name": "",
-        "variant_option_one_value": "red",
-        "variant_option_two_name": "",
-        "variant_option_two_value": "",
-        "variant_option_three_name": "",
-        "variant_option_three_value": "",
-        "active": true,
-        "name": "API Variant / red",
-        "base_name": "API Variant",
-        ...
-    }
-}
-```
+  ```json
+  {
+      "product": {
+          "id": "06bf537b-c783-11e6-f6b9-85d80bdc36c0",
+          "source_id": "",
+          "variant_source_id": "",
+          "handle": "api_variant_handle",
+          "type": "",
+          "has_variants": false,
+          "variant_parent_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
+          "variant_option_one_name": "",
+          "variant_option_one_value": "red",
+          "variant_option_two_name": "",
+          "variant_option_two_value": "",
+          "variant_option_three_name": "",
+          "variant_option_three_value": "",
+          "active": true,
+          "name": "API Variant / red",
+          "base_name": "API Variant",
+      ...
+      }
+  }
+  ```
 
 4. Take a look at the parent product
 
 We can do that by making a GET request to:
 
-```
-http://{domain_prefix}.vendhq.com/api/products
-```
+  ```
+  http://{domain_prefix}.vendhq.com/api/products
+  ```
 
 ```json
 {
