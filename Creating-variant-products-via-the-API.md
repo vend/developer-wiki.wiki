@@ -1,3 +1,5 @@
+_Please, read the [main article](https://github.com/vend/developer-wiki/wiki/Product-variants-API-HowTo) about variants for more information about how variants work._
+
 The following steps can be used to create a set of variant products
 
 # 1. Create main/parent product
@@ -225,3 +227,8 @@ _Response payload:_
       ]
   }
   ```
+
+# 6. Final notes
+
+- In order to delete the main product, all variants need to be deleted first.
+- Variants can't be re-assigned from one parent to another
