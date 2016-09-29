@@ -8,7 +8,7 @@ All the usual required data (`name`, `sku`, `handle` and `retail_price`) needs t
 http://{domain_prefix}.vendhq.com/api/products
 ```
 
-Request payload:
+_Request payload:_
 
 ```json
 {
@@ -21,7 +21,7 @@ Request payload:
 }
 ```
 
-Response payload:
+_Response payload:_
 
 ```json
 {
@@ -42,53 +42,7 @@ Response payload:
 		"active": true,
 		"name": "API Variant / yellow",
 		"base_name": "API Variant",
-		"description": "",
-		"image": "",
-		"image_large": "",
-		"images": null,
-		"sku": "api_variant_sku",
-		"tags": "",
-		"brand_id": "",
-		"brand_name": "",
-		"supplier_name": "",
-		"supplier_code": "",
-		"supply_price": "0.00",
-		"account_code_purchase": "",
-		"account_code_sales": "",
-		"track_inventory": true,
-		"button_order": "",
-		"inventory": [],
-		"price_book_entries": [{
-			"id": "c30a9c5d-f34a-5650-5aa7-22cc820ea3aa",
-			"product_id": "06bf537b-c783-11e6-f6b9-85d5ab5a0c45",
-			"price_book_id": "b1cc4593-f019-11e3-a0f5-b8ca3a64f8f4",
-			"price_book_name": "General Price Book (All Products)",
-			"type": "BASE",
-			"outlet_name": "",
-			"outlet_id": "",
-			"customer_group_name": "",
-			"customer_group_id": "b1ca8902-f019-11e3-a0f5-b8ca3a64f8f4",
-			"price": 107.35391,
-			"loyalty_value": null,
-			"tax": 16.10309,
-			"tax_id": "b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4",
-			"tax_rate": 0.15,
-			"tax_name": "GST",
-			"display_retail_price_tax_inclusive": 1,
-			"min_units": "",
-			"max_units": "",
-			"valid_from": "",
-			"valid_to": ""
-		}],
-		"price": 107.35391,
-		"tax": 16.10309,
-		"tax_id": "b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4",
-		"tax_rate": 0.15,
-		"tax_name": "GST",
-		"taxes": null,
-		"display_retail_price_tax_inclusive": 1,
-		"updated_at": "2016-09-29 12:45:43",
-		"deleted_at": ""
+        ...
 	}
 }
 ```
@@ -99,7 +53,7 @@ Response payload:
 
 In order to do that, we'll need to post a very similar payload as for the main product. There are 2 things that we **have** to change, the `sku` and the variant option value. The important thing to make sure of here is that the `handle` has to be exactly the same as the one of the parent product.
 
-Request payload:
+_Request payload:_
 
 ```json
 {
@@ -112,7 +66,7 @@ Request payload:
 }
 ```
 
-Response payload:
+_Response payload:_
 
 ```json
 {
@@ -133,55 +87,7 @@ Response payload:
         "active": true,
         "name": "API Variant / orange",
         "base_name": "API Variant",
-        "description": "",
-        "image": "",
-        "image_large": "",
-        "images": null,
-        "sku": "api_variant_sku_1",
-        "tags": "",
-        "brand_id": "",
-        "brand_name": "",
-        "supplier_name": "",
-        "supplier_code": "",
-        "supply_price": "0.00",
-        "account_code_purchase": "",
-        "account_code_sales": "",
-        "track_inventory": true,
-        "button_order": "",
-        "inventory": [],
-        "price_book_entries": [
-            {
-                "id": "b0d3cd60-0b35-b65a-745b-196101273ad4",
-                "product_id": "06bf537b-c783-11e6-f6b9-85d842b2f7a5",
-                "price_book_id": "b1cc4593-f019-11e3-a0f5-b8ca3a64f8f4",
-                "price_book_name": "General Price Book (All Products)",
-                "type": "BASE",
-                "outlet_name": "",
-                "outlet_id": "",
-                "customer_group_name": "",
-                "customer_group_id": "b1ca8902-f019-11e3-a0f5-b8ca3a64f8f4",
-                "price": 107.35391,
-                "loyalty_value": null,
-                "tax": 16.10309,
-                "tax_id": "b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4",
-                "tax_rate": 0.15,
-                "tax_name": "GST",
-                "display_retail_price_tax_inclusive": 1,
-                "min_units": "",
-                "max_units": "",
-                "valid_from": "",
-                "valid_to": ""
-            }
-        ],
-        "price": 107.35391,
-        "tax": 16.10309,
-        "tax_id": "b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4",
-        "tax_rate": 0.15,
-        "tax_name": "GST",
-        "taxes": null,
-        "display_retail_price_tax_inclusive": 1,
-        "updated_at": "2016-09-29 13:04:16",
-        "deleted_at": ""
+        ...
     }
 }
 ```
@@ -189,6 +95,8 @@ Response payload:
 3. Create another variant
 
 Let's just create another variant to have some more data to present.
+
+_Request payload:_
 
 ```json
 {
@@ -200,6 +108,8 @@ Let's just create another variant to have some more data to present.
 	"variant_option_one_value": "red"
 }
 ```
+
+_Response payload:_
 
 ```json
 {
@@ -220,55 +130,7 @@ Let's just create another variant to have some more data to present.
         "active": true,
         "name": "API Variant / red",
         "base_name": "API Variant",
-        "description": "",
-        "image": "",
-        "image_large": "",
-        "images": null,
-        "sku": "api_variant_sku_2",
-        "tags": "",
-        "brand_id": "",
-        "brand_name": "",
-        "supplier_name": "",
-        "supplier_code": "",
-        "supply_price": "0.00",
-        "account_code_purchase": "",
-        "account_code_sales": "",
-        "track_inventory": true,
-        "button_order": "",
-        "inventory": [],
-        "price_book_entries": [
-            {
-                "id": "4a454435-31c1-0fa1-bbe1-469d1375598f",
-                "product_id": "06bf537b-c783-11e6-f6b9-85d80bdc36c0",
-                "price_book_id": "b1cc4593-f019-11e3-a0f5-b8ca3a64f8f4",
-                "price_book_name": "General Price Book (All Products)",
-                "type": "BASE",
-                "outlet_name": "",
-                "outlet_id": "",
-                "customer_group_name": "",
-                "customer_group_id": "b1ca8902-f019-11e3-a0f5-b8ca3a64f8f4",
-                "price": 107.35391,
-                "loyalty_value": null,
-                "tax": 16.10309,
-                "tax_id": "b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4",
-                "tax_rate": 0.15,
-                "tax_name": "GST",
-                "display_retail_price_tax_inclusive": 1,
-                "min_units": "",
-                "max_units": "",
-                "valid_from": "",
-                "valid_to": ""
-            }
-        ],
-        "price": 107.35391,
-        "tax": 16.10309,
-        "tax_id": "b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4",
-        "tax_rate": 0.15,
-        "tax_name": "GST",
-        "taxes": null,
-        "display_retail_price_tax_inclusive": 1,
-        "updated_at": "2016-09-29 13:03:16",
-        "deleted_at": ""
+        ...
     }
 }
 ```
