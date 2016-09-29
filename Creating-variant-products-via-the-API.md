@@ -135,7 +135,7 @@ _Response payload:_
   }
   ```
 
-4. Take a look at the parent product
+# 4. Take a look at the parent product
 
 We can do that by making a GET request to:
 
@@ -173,7 +173,7 @@ We can do that by making a GET request to:
 
 Because this product finally has valid variants, the `variant_option_one_name` is returned with its value.
 
-5. Get all the variants
+# 5. Get all the variants
 
 Using the `handle` query parameter we can retrieve all the products with a given handle, which effectively means all the variants (parent and children) of that product:
 
