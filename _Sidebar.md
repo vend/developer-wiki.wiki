@@ -1,4 +1,8 @@
-- [Home](https://github.com/vend/vend-api-docs/wiki)
+# REST API
+- [Consignments]()
+- [Variants]()
+ - [Creating variants]()
+
 ---
 Payments API
 - [Reference](https://github.com/vend/vend-api-docs/wiki/Payments-API:-Reference)
