@@ -12,9 +12,13 @@ Welcome to Vend's Developer Wiki.
 - [Interesting projects and other resources](https://github.com/vend/developer-wiki/wiki/Useful-resources-and-interesting-projects)
 
 ##Payments  
- - [Payments API: Reference](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference)
- - [Payments API: Getting Started](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started)
+- [Payments API: Reference](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference)
+- [Payments API: Getting Started](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started)
 
 ##Ecommerce  
- - [Theme Filters](https://github.com/vend/developer-wiki/wiki/Theme-Filters)
- - [Theme Objects](https://github.com/vend/developer-wiki/wiki/Theme-Objects) 
+- [Theme Filters](https://github.com/vend/developer-wiki/wiki/Theme-Filters)
+- [Theme Objects](https://github.com/vend/developer-wiki/wiki/Theme-Objects) 
+
+##Redirection and deep-linking
+
+- [Redirect API](https://github.com/vend/developer-wiki/wiki/Redirect-API-and-iOS-deep-link)
