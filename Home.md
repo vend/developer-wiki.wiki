@@ -4,7 +4,7 @@ Welcome to Vend's Developer Wiki.
 
 ##REST API  
 - [Consignments](https://github.com/vend/developer-wiki/wiki/Consignments-how_to)
-- [Loyalty](https://github.com/vend/developer-wiki/wiki/Loyalty-how_to)
+- [Loyalty](https://github.com/vend/developer-wiki/wiki/Loyalty-HowTo)
 - [Sale returns](https://github.com/vend/developer-wiki/wiki/Returning-sale-via-API)
 - [Variants](https://github.com/vend/developer-wiki/wiki/Product-variants-API-HowTo)
  - [Creating variants](https://github.com/vend/developer-wiki/wiki/Creating-variant-products-via-the-API)
