@@ -32,6 +32,12 @@ The `data` attribute of that event will have the following structure:
 }
 ```
 
+
+---
+**NOTE:** Currently the `id` and the `client_sale_id` will be identical but generally it should not be assumed that this is always going to be the case. The `id` is the final id that the sale will have on the server and the `client_sale_id` is an id generated on the client side for the purpose of tracking the sale's state locally.
+
+---
+
 ## Event handling
 
 Here's an example of how a browser extension can subscribe to those events and perform actions based on them:
