@@ -15,7 +15,8 @@ The `data` attribute of that event will have the following structure:
 			"totals": {
 				"total_tax": "0.39131",
 				"total_price": "2.60870",
-				"total_paid": "0.00"
+				"total_paid": "0.00",
+				"total_to_pay": "3.00"
 			},
 			"line_items": [{
 				"product_id": "b1db66d5-f019-11e3-a0f5-b8ca3a64f8f4",
@@ -23,7 +24,8 @@ The `data` attribute of that event will have the following structure:
 				"unit_price": "2.60870",
 				"unit_tax": "0.39131",
 				"tax_id": "b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4"
-			}]
+			}],
+			"customer_id": "dc85058a-a683-11e4-ef46-e256d3551c9d"
 		}
 	},
 	"source": "Vend Client API"
