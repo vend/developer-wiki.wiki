@@ -42,18 +42,39 @@ Example response payload:
 
 ```javascript
 {
-    "success": true,
-    "step": "DATA",
-    "register_sale": {
-        "totals": {
-            "total_to_pay": "130.40",
-            "total_tax": "17.01"
-        }
+  "success": true,
+  "step": "DATA",
+  "register_sale": {
+    "id": "5194354d-9080-8dda-11e6-9660dfac7dce",
+    "client_id": "web_register",
+    "client_sale_id": "5194354d-9080-8dda-11e6-9660dfac7dce",
+    "totals": {
+      "total_tax": "2.34783",
+      "total_price": "15.65217",
+      "total_paid": "10.00",
+      "total_to_pay": "18.00"
     },
-    "payment": {
-        "register_id": "b8ca3a65-011c-11e4-fbb5-5973b0e372df",
-        "amount": "130.40"
+    "line_items": [
+      {
+        "product_id": "0800278f-358c-11e6-fcf3-9005a15efdc0",
+        "quantity": "1",
+        "unit_price": "17.39130",
+        "unit_tax": "2.60870",
+        "tax_id": "00000000-0002-0002-0002-000000000003"
+      }
+    ],
+    "customer_id": "0800278f-358c-11e6-fcf3-9005a1e4b2b9",
+    "discount": {
+      "product_id": "0800278f-358c-11e6-fcf3-9005a28c9fbf",
+      "price": "1.73913",
+      "tax": "0.26087",
+      "tax_id": "00000000-0002-0002-0002-000000000003"
     }
+  },
+  "payment": {
+    "register_id": "0800278f-358c-11e6-fcf3-9005a15d99d9",
+    "amount": "8.00"
+  }
 }
 ```
 
