@@ -1,5 +1,3 @@
-### _Careful! This functionality requires the use of our API 2.0 BETA. Proceed with caution._
-
 Using the following steps you will be able to handle returning a sale via the API.
 
 ## 1. Initiating the return.
