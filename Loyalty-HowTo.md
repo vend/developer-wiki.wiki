@@ -213,7 +213,7 @@ Let's say we have an existing on-account sale like this:
 	"customer_name": "Johnny Bravo",
 	"customer": {...},
 	"user_id": "b1ed6158-f019-11e3-a0f5-b8ca3a64f8f4",
-	"user_name": "piotr.zurek@gmail.com",
+	"user_name": "k@gmail.com",
 	"sale_date": "2016-11-07 18:57:45",
 	"created_at": "2016-11-07 18:58:29",
 	"updated_at": "2016-11-07 18:58:29",
@@ -340,7 +340,7 @@ It is also not necessary to include read-only items like `taxes` or `totals` so 
 
 > **Note:**
 > If the partial payment you are adding is going to bring the total paid amount to the full sale total, you should also change the status of the sale to an appropriate "closed" status.
-> Below are pendinging statuses and their respective closed variations:
-> SAVED -> CLOSED
-> ONACCOUNT -> ONACCOUNT_CLOSED
-> LAYBY -> LAYBY_CLOSED
+> Below are pending statuses and their respective closed variations:  
+> SAVED -> CLOSED   
+> ONACCOUNT -> ONACCOUNT_CLOSED   
+> LAYBY -> LAYBY_CLOSED   
