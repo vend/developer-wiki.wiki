@@ -168,7 +168,13 @@ The next step in the redemption process should be chekcing how much loyalty cust
 ##<a name="payment"></a>Payment
 
 The final step of redeeming loyalty is adding a payment of that type to a new or existing open sale.
-This can be achieved
+
+> **Note:**
+> Loyalty should not be incurred on the portion of the sale's total that was paid with the loyalty payment type.
+
+###<a name="full_payment"></a>Full payment on a new sale
+
+This can be achieved by POSTing a payload like below to the `/api/register_sales` endpoint:
 
 ```json
 {
@@ -190,5 +196,5 @@ This can be achieved
 }
 ```
 
-> **Note:**
-> Loyalty should not be incurred on the portion of the sale's total that was paid with the loyalty payment type.
+###<a name="partial_payment"></a>Partial payment on an existing sale
+
