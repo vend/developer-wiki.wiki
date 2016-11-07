@@ -11,7 +11,8 @@ Vend Loyalty system allows customers to earn virtual currency to spend on subseq
 > 	- [Payment type](#payment_type)
 > 	- [Loyalty balance](#loyalty_balance)
 > 	- [Payment](#payment)
-
+> 		- [Full payment](#full_payment)
+> 		- [Partial payment](#partial_payment)
 * * *
 
 #<a name="value"></a>Determining loyalty value
