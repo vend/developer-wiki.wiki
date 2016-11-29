@@ -63,8 +63,8 @@
 | `short_code` | `"mlzs94"` | optional | used for loyalty claiming, can be overwritten but must be unique. |
 | `invoice_number` | `"MR-1484-NZ"` | optional | invoice number, if omitted one will be assigned by Vend. |
 | `invoice_sequence` | `1484` | optional | Numeric part of the invoice number. |
-| `register_sale_products` | `[]` | An array of line items - definition of attributes in a table below. When updating a sale all existing products need to be included in the payload or they will be deleted. |
-| `register_sale_payments` | `[]` | An array of payments - definition of attributes in a table below. |
+| `register_sale_products` | `[]` |  | An array of line items - definition of attributes in a table below. When updating a sale all existing products need to be included in the payload or they will be deleted. |
+| `register_sale_payments` | `[]` |  | An array of payments - definition of attributes in a table below. |
 
 | Attribute | Sample Value | Req/Opt | Description |
 |----------	|:------------:|:-------:|-------------|
