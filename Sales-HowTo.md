@@ -60,24 +60,23 @@
 | `sale_date` | `"2016-05-05 23:35:34"` | optional | by default current time will be assigned |
 | `note` | `""` | optional | a note to be attached to the sale |
 | `status` | `"CLOSED"` | **required** | **One of: `SAVED`, `CLOSED`, `ON_ACCOUNT`, `LAYBY`, `ON_ACCOUNT_CLOSED`, `LAYBY_CLOSED`** |
-| `short_code` | `"mlzs94"` | optional | used for loyalty claiming, can be overwritten but must be unique |
-| `invoice_number` | `"MR-1484-NZ"` | optional | invoice number, if omitted one will be assigned by Vend |
-| `invoice_sequence` | `1484` | optional | 
- |
+| `short_code` | `"mlzs94"` | optional | used for loyalty claiming, can be overwritten but must be unique. |
+| `invoice_number` | `"MR-1484-NZ"` | optional | invoice number, if omitted one will be assigned by Vend. |
+| `invoice_sequence` | `1484` | optional | Numeric part of the invoice number. |
 | `register_sale_products` | `[]` | An array of line items - definition of attributes in a table below. When updating a sale all existing products need to be included in the payload or they will be deleted. |
-| `register_sale_payments` | `[]` | An array of payments - definition of attributes in a table below |
+| `register_sale_payments` | `[]` | An array of payments - definition of attributes in a table below. |
 
 | Attribute | Sample Value | Req/Opt | Description |
 |----------	|:------------:|:-------:|-------------|
-| `product_id` | `"b1d87b58-f019-11e3-a0f5-b8ca3a64f8f4"` | **required** | **Vend product id** |
+| `product_id` | `"b1d87b58-f019-11e3-a0f5-b8ca3a64f8f4"` | **required** | **Vend product `id`** |
 | `register_id` | `"b1e198a9-f019-11e3-a0f5-b8ca3a64f8f4"` | optional | A line item can be added on a different register than the sale was initially created. |
 | `sequence` | `0` | optional | Order of the line item in the sale, safe to ignore. |
 | `quantity` | `1` | **required** | **Product quantity** |
 | `price` | `22` | **required** | **Unit price, tax exclusive** |
-| `cost` | `20` | optional | cost to be used for margin calculations |
-| `price_set` | `0` | optional | bool value describing if sale was modified manually. Setting this to `1` will prevent price recalculation in the sell screen. |
-| `discount` | `0` | optional | if the price was changes discount can be declared here for reporting |
-| `loyalty_value` | `2.0` | optional | the value by which customer's loyalty balance should be increased |
+| `cost` | `20` | optional | Cost to be used for margin calculations |
+| `price_set` | `0` | optional | Boolean value describing if sale was modified manually. Setting this to `1` will prevent price recalculation in the sell screen. |
+| `discount` | `0` | optional | If the price was set manually, discount can be declared here for reporting. |
+| `loyalty_value` | `2.0` | optional | the value by which customer's loyalty balance should be increased. |
 | `tax` | `3.3` | **required** | **Tax value** |
 | `tax_id` | `"b1d192bc-f019-11e3-a0f5-b8ca3a64f8f4"` | **required** | **Tax id as retrieved from `/api/taxes`.** |
 | `status` | `"SAVED"` | optional | CONFIRMED is the only meaningful, non-default option. Makes it impossible to remove product from the sale. |
