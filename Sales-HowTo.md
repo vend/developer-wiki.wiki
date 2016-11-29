@@ -69,7 +69,7 @@
 
 | Attribute | Sample Value | Req/Opt | Description |
 |----------	|:------------:|:-------:|-------------|
-| `product_id` | `"b1d87b58-f019-11e3-a0f5-b8ca3a64f8f4"` | **required** | `Vend product id` |
+| `product_id` | `"b1d87b58-f019-11e3-a0f5-b8ca3a64f8f4"` | **required** | **Vend product id** |
 | `register_id` | `"b1e198a9-f019-11e3-a0f5-b8ca3a64f8f4"` | optional | A line item can be added on a different register than the sale was initially created. |
 | `sequence` | `0` | optional | Order of the line item in the sale, safe to ignore. |
 | `quantity` | `1` | **required** | **Product quantity** |
