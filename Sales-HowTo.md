@@ -87,3 +87,9 @@
 | `retailer_payment_type_id` | `"b1e1d70e-f019-11e3-a0f5-b8ca3a64f8f4"` | **required** | **Payment type id - that's the `id` of payment types retrieved from `/api/payment_types`** |
 | `payment_date` | `"2016-05-05 23:35:34"` | optional | By default current time will be assigned |
 | `amount` | `25.3` | **required** | **Payment amount** |
+
+# Gotchas
+- An incorrect payload will not cause an error when posted to the `/api/register_sales` endpoint. Instead, an empty sale, with no products and payments will be created and the server will respond with `200 OK`.
+- When updating a sale, it's important to include all previously existing line items (`register_sale_products`) that should be left untouched. All line items not in the payload will be deleted from the sale.
+- The sale should never me posted with `OPEN` status. That status is reserved for the client-side applications and should never make it to the server.
+- Please refer here for information about adding payments and finalising sales: https://github.com/vend/developer-wiki/wiki/Returning-sale-via-API#3-finalising-the-return
