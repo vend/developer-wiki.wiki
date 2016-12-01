@@ -1,5 +1,7 @@
 # Minimal payload
 
+Here's a minimal payload which can be POSTed to `/api/regsiter_sales` to create a valid sale:
+
 ```json
 {
 	"register_id": "b1e198a9-f019-11e3-a0f5-b8ca3a64f8f4",
@@ -16,6 +18,8 @@
 ```
 
 # Full payload with explanation
+
+Follwing, is payload with all attributes that can be used to create a sale.
 
 ```json
 {
