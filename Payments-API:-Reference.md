@@ -6,7 +6,7 @@ interact with the Sell Screen at the point of sale.
 Integrators can interact with the current sale and control its flow with options
  such as approve, decline and print.
 
-For a hands-on guide see [Using the Payments API](https://github.com/vend/vend-api-docs/wiki/Using-the-Payments-API).
+For a hands-on guide see [Getting Started](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started).
 
 ### Contents
 
