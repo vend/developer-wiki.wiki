@@ -3,13 +3,11 @@ Liquid objects contain attributes to output dynamic content on the page. For exa
 Liquid objects are also often referred to as Liquid variables.
 
 To output an object's attribute on the page, wrap them in {{ and }}, as shown below:
-</code>
-</pre>
-<div class="code panel pdl" style="border-width: 1px;">
-    <div class="codeContent panelContent pdl">
-        <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: php; gutter: false; theme: Confluence" data-theme="Confluence">{{ product.name }} &lt;!-- Output: “T-rex T-shirt” --&gt;</pre>
-    </div>
-</div>
+
+```
+{{ product.name }} <!-- Output: “T-rex T-shirt” -->
+```
+
 <p><strong>Below is a list of Liquid objects that the Vend E-commerce Templates supports:</strong></p>
 <div class="table-wrap">
     <table style="line-height: 1.42857;" class="confluenceTable">
