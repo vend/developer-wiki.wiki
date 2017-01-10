@@ -11,6 +11,9 @@ Welcome to Vend's Developer Wiki.
 - [Community client libraries](https://github.com/vend/developer-wiki/wiki/Community-client-libraries)
 - [Interesting projects and other resources](https://github.com/vend/developer-wiki/wiki/Useful-resources-and-interesting-projects)
 
+##Client API
+- [Sale:update hooks in the browser](https://github.com/vend/developer-wiki/wiki/Browser-based-sale:update-hooks)
+
 ##Payments  
 - [Payments API: Reference](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference)
 - [Payments API: Getting Started](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started)
