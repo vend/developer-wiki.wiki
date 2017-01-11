@@ -3,13 +3,14 @@
 Welcome to Vend's Developer Wiki. 
 
 ##REST API  
-- [Consignments](https://github.com/vend/developer-wiki/wiki/Consignments-HowTo)
 - [Loyalty](https://github.com/vend/developer-wiki/wiki/Loyalty-HowTo)
-- [Sale returns](https://github.com/vend/developer-wiki/wiki/Returning-sale-via-API)
 - [Variants](https://github.com/vend/developer-wiki/wiki/Product-variants-API-HowTo)
  - [Creating variants](https://github.com/vend/developer-wiki/wiki/Creating-variant-products-via-the-API)
-- [Community client libraries](https://github.com/vend/developer-wiki/wiki/Community-client-libraries)
-- [Interesting projects and other resources](https://github.com/vend/developer-wiki/wiki/Useful-resources-and-interesting-projects)
+- [Composite products](https://github.com/vend/developer-wiki/wiki/Creating-composite-products-via-the-REST-API)
+- [Closing the register](https://github.com/vend/developer-wiki/wiki/Closing-the-register-via-the-API)
+- [Consignments](https://github.com/vend/developer-wiki/wiki/Consignments-HowTo)
+- [Creating and editing sales](https://github.com/vend/developer-wiki/wiki/Sales-HowTo)
+- [Sale returns](https://github.com/vend/developer-wiki/wiki/Returning-sale-via-API)
 
 ##Client API
 - [Sale:update hooks in the browser](https://github.com/vend/developer-wiki/wiki/Browser-based-sale:update-hooks)
@@ -25,3 +26,8 @@ Welcome to Vend's Developer Wiki.
 ##Redirection and deep-linking
 
 - [Redirect API](https://github.com/vend/developer-wiki/wiki/Redirect-API-and-iOS-deep-link)
+
+##Other
+- [Community client libraries](https://github.com/vend/developer-wiki/wiki/Community-client-libraries)
+- [Interesting projects and other resources](https://github.com/vend/developer-wiki/wiki/Useful-resources-and-interesting-projects)
+
