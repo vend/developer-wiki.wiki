@@ -24,7 +24,7 @@ Optional parameters:
 2. Based on the sale `id` from the response in the previous step open the sale in your app using the link above.
 3. The cashier will complete the sale and depending on the platform one of 2 things will happen:
 
-- `ios` - if the callback_url is specified the application will attempt to open that URL and pass the sale status payload,
+- `ios` - if the `callback_url` is specified the application will attempt to open that URL and pass the sale status payload,
 - `web` - the window object will emit a postMessage event in 1 of 2 forms:
  - for the new Register app:
 
