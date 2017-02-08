@@ -22,28 +22,4 @@ Optional parameters:
 
 1. Create a sale in Vend via the REST API as described in Vend API documentation. 
 2. Based on the sale `id` from the response in the previous step open the sale in your app using the link above.
-3. The cashier will complete the sale and depending on the platform one of 2 things will happen:
-  - `ios` - if the `callback_url` is specified the application will attempt to open that URL and pass the sale status payload,
-  - `web` - if Vend was opened in an iframe, this iframe will send a postMessage event in 1 of 2 forms:
-    - for the new Register app:
-
-  ```json
-  {
-      "eventName": "sale:complete",
-      "data": {
-          "sale": {
-              "id": "<sale id or localId>",
-              "status": "<sale status>"
-          }
-      }
-  }
-  ```
-
-    - for the Sell Screen:
-
-  ```json
-  {
-      "event": "vend.register_sale.complete",
-      "id": "xxx-xxx-xxx-xxx"
-  }
-  ```
+3. The cashier will complete the sale and on `iOS`, if the `callback_url` is specified the application will attempt to open that URL and pass the sale status payload,
