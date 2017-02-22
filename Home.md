@@ -10,7 +10,7 @@ Welcome to Vend's Developer Wiki.
 - [Closing the register](https://github.com/vend/developer-wiki/wiki/Closing-the-register-via-the-API)
 - [Consignments](https://github.com/vend/developer-wiki/wiki/Consignments-HowTo)
 - [Creating and editing sales](https://github.com/vend/developer-wiki/wiki/Sales-HowTo)
-- [Sale returns](https://github.com/vend/developer-wiki/wiki/Returning-sale-via-API)
+- [Sale returns](https://github.com/vend/developer-wiki/wiki/Returning-sales-via-the-API)
 
 ##Client API
 - [Sale:update hooks in the browser](https://github.com/vend/developer-wiki/wiki/Browser-based-sale:update-hooks)
