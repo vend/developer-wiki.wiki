@@ -1,5 +1,7 @@
 <img src="https://www.vendhq.com/images/icns/vend-tag-logo.svg" width="150">
 
+_Subscribe to our [mailing list](http://bit.ly/VendAPINewsletter) and receive all the latest API-related updates_
+
 Welcome to Vend's Developer Wiki. 
 
 ##REST API  
