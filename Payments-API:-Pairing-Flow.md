@@ -24,6 +24,7 @@ To recap, by this point you have:
 - Some method of allowing the user to choose which Register to associate a terminal SN to
 
 As we know from from [DATA Step in the Payments API](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference#response), we have access to the `register_id` which has sent a payment request to our gateway. 
+Abridged Payload from the DATA step:
 
 ```javascript
 {
