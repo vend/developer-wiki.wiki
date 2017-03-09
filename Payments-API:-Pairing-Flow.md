@@ -16,6 +16,17 @@ To access the UUID of a register, you will need OAuth access to the Vend store. 
 For help with OAuth, read our documentation on [How to OAuth with Vend](https://developers.vendhq.com/documentation/oauth.html).
 For help with requesting register info, see our [REST API Reference for the `/registers` endpoint](https://developers.vendhq.com/documentation/api/0.x/registers.html). 
 
+## Step by Step
+1. Merchant starts pairing flow.
+2. Your service requests OAuth access to the Merchant's Vend account.
+3. Merchant allows OAuth access.
+4. Present a field asking for Terminal Serial Number or asking for Terminal Pairing Code (Recommended: you can display the pairing code on the device being paired).
+5. The pairing code entered should match what the device is showing.
+6. Present a dropdown list of Register Name choices which you retrieve from the REST API.
+7. Store the association between the chosen register and the terminal that was identified.
+8. You are now ready to receive payments from that register. 
+
+
 ## Where to Pair
 You may notice from offical payment integrations, that there is a "Configure your X Account with Vend" button in the Edit Payment page, which launches a modal and takes the user through the pairing flow. 
 
