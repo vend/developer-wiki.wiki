@@ -13,8 +13,12 @@ A register in Vend refers to a place in an outlet (or store), where goods or ser
 Each register in Vend has a Universally Unique Identifier (UUID), and each payment terminal has a unique Serial Number (S/N), which can be used to create a unique association that your service can then store and use to direct transactions to the correct terminals. 
 
 To access the UUID of a register, you will need OAuth access to the Vend store. You are then able to 
-For help with OAuth, read our documentation on [how to OAuth with Vend](https://developers.vendhq.com/documentation/oauth.html).
+For help with OAuth, read our documentation on [How to OAuth with Vend](https://developers.vendhq.com/documentation/oauth.html).
 For help with requesting register info, see our [REST API Reference for the `/registers` endpoint](https://developers.vendhq.com/documentation/api/0.x/registers.html). 
 
-##
+## Routing Payments
+To recap, by this point you have a web service that is able to talk to your payment terminals,
+You have approved OAuth to a Vend store, 
+and a database to store RegisterUUID<->TerminalSN values in.
+
 
