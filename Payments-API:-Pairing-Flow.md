@@ -23,4 +23,6 @@ To recap, by this point you have:
 - A database in which to store RegisterUUID<->TerminalSN pairings
 - Some method of allowing the user to choose which Register to associate a terminal SN to
 
+As we know from from [DATA Step in the Payments API](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference#response), we have access to the `register_id` which has sent a payment request to our gateway. 
 
+We can therefore lookup that UUID in our database and find the associated terminal SN to route the payment to.
