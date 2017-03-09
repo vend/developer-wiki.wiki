@@ -19,7 +19,8 @@ For help with requesting register info, see our [REST API Reference for the `/re
 ## Routing Payments
 To recap, by this point you have:
 - A web service that is able to talk to your payment terminals
-- Approved OAuth to a Vend store
+- A flow for getting approved OAuth to a Vend store
 - A database in which to store RegisterUUID<->TerminalSN pairings
+- Some method of allowing the user to choose which Register to associate a SN to.
 
 
