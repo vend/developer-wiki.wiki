@@ -17,8 +17,9 @@ For help with OAuth, read our documentation on [How to OAuth with Vend](https://
 For help with requesting register info, see our [REST API Reference for the `/registers` endpoint](https://developers.vendhq.com/documentation/api/0.x/registers.html). 
 
 ## Routing Payments
-To recap, by this point you have a web service that is able to talk to your payment terminals,
-You have approved OAuth to a Vend store, 
-and a database to store RegisterUUID<->TerminalSN values in.
+To recap, by this point you have:
+- A web service that is able to talk to your payment terminals
+- Approved OAuth to a Vend store
+- A database in which to store RegisterUUID<->TerminalSN pairings
 
 
