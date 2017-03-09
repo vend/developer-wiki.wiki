@@ -1,5 +1,5 @@
 # Overview
-If servicing multi-outlet (or multi-lane) merchants, then your payment integration needs to have some concept of association between [Vend Registers](#registers in vend) and Payment Terminals, so that your web service _knows_ which terminal in the store - or in the country - a transaction is intended for. 
+If servicing multi-outlet (or multi-lane) merchants, then your payment integration needs to have some concept of association between **Registers in Vend** and **Payment Terminals**, so that your web service _knows_ which terminal in the store - or in the country - a transaction is intended for. 
 
 We call the method the user follows to create this association the **Pairing Flow**.
 
