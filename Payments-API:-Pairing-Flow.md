@@ -23,7 +23,7 @@ This is reserved for preferred payment integrations, meaning that your pairing f
 
 If you include the pairing option in the transact screens, then it's possible to instruct users to do their register pairing from within the modal that opens on the Pay screen.
 
-However, if you are at this stage, and what is more, reading through documentation, we probably want to chat. 
+However, if you are at this stage, and what is more, reading through documentation, we probably want to chat about the possibility of including your flow in-app. 
 Email payments@vendhq.com and let us know what you're working on.
 
 ## Routing Payments
