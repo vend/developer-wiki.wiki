@@ -4,7 +4,7 @@ The aim of this guide is provide a practical example of how to get your payment
 integration ready for use with Vend.
 
 #### Just want the raw docs?
-[Find the API Reference docs here](https://github.com/vend/developer-wiki/wiki/Reference)
+[Find the API Reference docs here](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference)
 
 ### Contents
 
