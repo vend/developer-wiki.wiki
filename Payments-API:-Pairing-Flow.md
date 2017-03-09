@@ -16,6 +16,16 @@ To access the UUID of a register, you will need OAuth access to the Vend store. 
 For help with OAuth, read our documentation on [How to OAuth with Vend](https://developers.vendhq.com/documentation/oauth.html).
 For help with requesting register info, see our [REST API Reference for the `/registers` endpoint](https://developers.vendhq.com/documentation/api/0.x/registers.html). 
 
+## Where to Pair
+You may notice from offical payment integrations, that there is a "Configure your X Account with Vend" button in the Edit Payment page, which launches a modal and takes the user through the pairing flow. 
+
+This is reserved for preferred payment integrations, meaning that your pairing flow would need to exist outside of Vend, or as a **first step BEFORE payments can be taken on the sell page**.
+
+If you include the pairing option in the transact screens, then it's possible to instruct users to do their register pairing from within the modal that opens on the Pay screen.
+
+However, if you are at this stage, and what is more, reading the documentation, we probably want to chat. 
+Email payments@vendhq.com and let us know what you're working on.
+
 ## Routing Payments
 To recap, by this point you have:
 - A web service that is able to talk to your payment terminals
