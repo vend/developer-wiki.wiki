@@ -21,6 +21,6 @@ To recap, by this point you have:
 - A web service that is able to talk to your payment terminals
 - A flow for getting approved OAuth to a Vend store
 - A database in which to store RegisterUUID<->TerminalSN pairings
-- Some method of allowing the user to choose which Register to associate a SN to.
+- Some method of allowing the user to choose which Register to associate a terminal SN to
 
 
