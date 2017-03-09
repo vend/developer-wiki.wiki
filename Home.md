@@ -17,9 +17,10 @@ Welcome to Vend's Developer Wiki.
 ##Client API
 - [Sale:update hooks in the browser](https://github.com/vend/developer-wiki/wiki/Browser-based-sale:update-hooks)
 
-##Payments  
-- [Payments API: Reference](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference)
-- [Payments API: Getting Started](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started)
+##Payments API  
+- [Getting Started](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started)
+- [Reference](https://github.com/vend/developer-wiki/wiki/Payments-API:-Reference)
+- [Pairing Flow](https://github.com/vend/developer-wiki/wiki/Payments-API:-Pairing-Flow)
 
 ##Ecommerce  
 - [Theme Filters](https://github.com/vend/developer-wiki/wiki/Theme-Filters)
