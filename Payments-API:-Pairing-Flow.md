@@ -5,6 +5,16 @@ We call the method the user follows to create this association the **Pairing Flo
 
 **If you are getting ahead of yourself, see the** [Getting Started Guide](https://github.com/vend/developer-wiki/wiki/Payments-API:-Getting-Started).
 
-#### Registers in Vend
-_A register in Vend refers to a place in an outlet (or store), where goods or services are sold from. This means that a register is its own device, iPad or computer, and needs its own ability to take payments. For this reason we recommend associating each individual register in Vend with a Payment terminal (by serial number)._
+## Concepts
+### Registers in Vend
+A register in Vend refers to a place in an outlet (or store), where goods or services are sold from. This means that a register is its own device, iPad or computer, and needs its own ability to take payments. For this reason we recommend associating each individual register in Vend with a Payment terminal (by serial number).
+
+### Pairing by Unique Identifier
+Each register in Vend has a Universally Unique Identifier (UUID), and each payment terminal has a unique Serial Number (S/N), which can be used to create a unique association that your service can then store and use to direct transactions to the correct terminals. 
+
+To access the UUID of a register, you will need OAuth access to the Vend store. You are then able to 
+For help with OAuth, read our documentation on [how to OAuth with Vend](https://developers.vendhq.com/documentation/oauth.html).
+For help with requesting register info, see our [REST API Reference for the `/registers` endpoint](https://developers.vendhq.com/documentation/api/0.x/registers.html). 
+
+##
 
