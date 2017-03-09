@@ -29,7 +29,7 @@ As we know from from [DATA Step in the Payments API](https://github.com/vend/dev
 {
   "success": true,
   "step": "DATA",
-  "register_sale": {<abridged>},
+  "register_sale": {...},
   "payment": {
     "register_id": "0800278f-358c-11e6-fcf3-9005a15d99d9",
     "amount": "8.00"
