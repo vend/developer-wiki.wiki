@@ -9,7 +9,7 @@ We call the method the user follows to create this association the **Pairing Flo
 ### Registers in Vend
 A register in Vend refers to a place in an outlet (or store), where goods or services are sold from. This means that a register is its own device, iPad or computer, and needs its own ability to take payments. For this reason we recommend associating each individual register in Vend with a Payment terminal (by serial number).
 
-### Pairing by Unique Identifier
+### Unique Pairings
 Each register in Vend has a Universally Unique Identifier (UUID), and each payment terminal has a unique Serial Number (S/N), which can be used to create a unique association that your service can then store and use to direct transactions to the correct terminals. 
 
 To access the UUID of a register, you will need OAuth access to the Vend store. You are then able to 
