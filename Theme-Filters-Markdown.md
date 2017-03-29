@@ -374,7 +374,8 @@ The split filter takes on a substring as a parameter. The substring is used as a
 **Output**
 
 
-``Hi,
+```
+Hi,
 how
 are
 you
